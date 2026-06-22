@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>アセプロ 山谷さん向け 週次リールテーマ候補レポート 2系統版</title>
+  <style>
+    :root {
+      --bg: #f5f7fa;
+      --paper: #fff;
+      --ink: #182433;
+      --muted: #667789;
+      --line: #d7e1ea;
+      --line-strong: #b9cad8;
+      --navy: #1f3145;
+      --blue: #1f6feb;
+      --green: #1f8a5b;
+      --amber: #a96b00;
+      --soft-blue: #e9f4ff;
+      --soft-green: #e9f8f0;
+      --soft-amber: #fff6df;
+      --soft-violet: #fbecfa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Segoe UI", "Yu Gothic UI", Meiryo, sans-serif;
+      font-size: 17px;
+      line-height: 1.72;
+      letter-spacing: 0;
+    }
+    a { color: var(--blue); text-underline-offset: 2px; }
+    header {
+      background: #152130;
+      color: #fff;
+      padding: 34px 24px 30px;
+    }
+    .wrap { max-width: 1260px; margin: 0 auto; }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 29px;
+      line-height: 1.35;
+    }
+    .lead {
+      margin: 0;
+      max-width: 990px;
+      color: #dce7f2;
+      font-size: 16.5px;
+    }
+    .meta {
+      margin-top: 8px;
+      color: #bfd0e0;
+      font-size: 14px;
+    }
+    main { padding: 30px 24px 56px; }
+    .summary {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .card, .panel {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+    .card { padding: 17px 18px; background: #fbfcfd; }
+    .label {
+      margin-bottom: 5px;
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: .08em;
+    }
+    .card strong { display: block; font-size: 18px; line-height: 1.45; }
+    .small { color: var(--muted); font-size: 14px; line-height: 1.62; }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0 0 18px;
+      padding: 8px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #edf3f8;
+    }
+    .tab {
+      appearance: none;
+      border: 1px solid #c4d4e2;
+      border-radius: 7px;
+      background: #fff;
+      color: #1f3145;
+      cursor: pointer;
+      padding: 10px 14px;
+      font: inherit;
+      font-size: 15px;
+      font-weight: 800;
+    }
+    .tab[aria-selected="true"] {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+    .panel {
+      display: none;
+      padding: 26px;
+      margin-bottom: 24px;
+      overflow-x: auto;
+    }
+    .panel.active { display: block; }
+    h2 {
+      margin: 0 0 16px;
+      font-size: 24px;
+      line-height: 1.36;
+    }
+    h3 {
+      margin: 30px 0 12px;
+      padding-left: 11px;
+      border-left: 4px solid var(--blue);
+      font-size: 19px;
+      line-height: 1.45;
+    }
+    p { margin: 0 0 17px; }
+    .note {
+      margin: 18px 0 24px;
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--green);
+      border-radius: 8px;
+      background: #f9fbfc;
+    }
+    .empty {
+      margin: 18px 0 24px;
+      padding: 20px;
+      border: 1px dashed #aec1d3;
+      border-radius: 8px;
+      background: #fbfcfd;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 28px;
+      font-size: 15px;
+      line-height: 1.58;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 12px 14px;
+      text-align: left;
+      vertical-align: top;
+      overflow-wrap: anywhere;
+    }
+    th {
+      background: #edf4f8;
+      font-weight: 800;
+      border-bottom: 3px solid var(--line-strong);
+    }
+    .angle-table th:nth-child(1), .angle-table td:nth-child(1) { width: 220px; }
+    .angle-table th:nth-child(2), .angle-table td:nth-child(2) { width: 36%; }
+    .angle {
+      display: inline-flex;
+      align-items: center;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 13.5px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .a-trend { color: #1760a8; background: var(--soft-blue); border: 1px solid #c6e0fb; }
+    .a-news { color: #9b3c92; background: var(--soft-violet); border: 1px solid #edcaec; }
+    .a-pattern { color: #00746a; background: #e6f7f5; border: 1px solid #bfe8e4; }
+    .a-beginner { color: #966100; background: var(--soft-amber); border: 1px solid #f3dd9f; }
+    .group-start td { border-top: 3px solid var(--line-strong); }
+    .integrated-table {
+      font-size: 14px;
+      line-height: 1.52;
+    }
+    .integrated-table th { background: #eaf0f6; }
+    .integrated-table th:nth-child(1), .integrated-table td:nth-child(1) { width: 18%; }
+    .integrated-table th:nth-child(2), .integrated-table td:nth-child(2) { width: 21%; }
+    .integrated-table th:nth-child(3), .integrated-table td:nth-child(3) { width: 18%; }
+    .integrated-table th:nth-child(4), .integrated-table td:nth-child(4) { width: 25%; }
+    .integrated-table th:nth-child(5), .integrated-table td:nth-child(5) { width: 12%; }
+    .integrated-table th:nth-child(6), .integrated-table td:nth-child(6) { width: 6%; }
+    .refs {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.62;
+    }
+    .core {
+      display: block;
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 13.5px;
+      line-height: 1.5;
+    }
+    details {
+      margin-top: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fbfcfd;
+      overflow: hidden;
+    }
+    summary {
+      cursor: pointer;
+      padding: 13px 16px;
+      font-weight: 800;
+      list-style: none;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::before {
+      content: "+";
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      width: 22px;
+      height: 22px;
+      margin-right: 9px;
+      border-radius: 999px;
+      color: #fff;
+      background: var(--navy);
+      line-height: 1;
+    }
+    details[open] summary { border-bottom: 1px solid var(--line); }
+    details[open] summary::before { content: "-"; }
+    .accordion-body { padding: 16px; background: #fff; }
+    footer { margin-top: 24px; color: var(--muted); font-size: 13px; }
+    @media (max-width: 960px) {
+      .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      body { font-size: 16px; }
+      header, main { padding-left: 14px; padding-right: 14px; }
+      h1 { font-size: 24px; }
+      .summary { grid-template-columns: 1fr; }
+      .panel { padding: 18px; }
+      table { min-width: 980px; font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>アセプロ 山谷さん向け 週次リールテーマ候補レポート</h1>
+      <p class="lead">参照元URLを「スプレッドシートURL版」と「山谷さんリストアップURL版」に分け、各タブ内で角度別の独立候補を出した後、最後に観点を統合した詳細候補へまとめる形式です。</p>
+      <div class="meta">作成日: 2026年6月22日11:17</div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="summary">
+      <div class="card">
+        <div class="label">対象</div>
+        <strong>スプレッドシートURL 13本</strong>
+        <div class="small">C列が2026年6月22日の行を参照</div>
+      </div>
+      <div class="card">
+        <div class="label">主軸</div>
+        <strong>時流・ニュース・伸びた型</strong>
+        <div class="small">初心者不安は補助扱い</div>
+      </div>
+      <div class="card">
+        <div class="label">外部温度感</div>
+        <strong>Instagram / YouTube / X / ニュース</strong>
+        <div class="small">今週の反応と日本株接続を確認</div>
+      </div>
+      <div class="card">
+        <div class="label">山谷さんURL</div>
+        <strong>未着</strong>
+        <div class="small">受領後に同形式で差し替え</div>
+      </div>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="レポート切り替え">
+      <button class="tab" id="tab-sheet" role="tab" aria-selected="true" aria-controls="panel-sheet">1. スプレッドシートURL版</button>
+      <button class="tab" id="tab-yamatani" role="tab" aria-selected="false" aria-controls="panel-yamatani">2. 山谷さんリストアップURL版</button>
+    </div>
+
+    <section class="panel active" id="panel-sheet" role="tabpanel" aria-labelledby="tab-sheet">
+      <h2>1. スプレッドシートURL版</h2>
+      <p class="note">2026年6月22日11:12時点でスプレッドシート、YouTube、X、ニュースを確認した内容をもとにしています。</p>
+      <p>今回は、講座寄りに絞りすぎず、SNS上で反応しやすい時流・ニュース接続・過去に伸びた型を先に広めに拾っています。初心者の不安は候補として残しつつ、主軸ではなく補助材料として配置しています。</p>
+
+      <h3>角度別の独立候補</h3>
+      <table class="angle-table">
+<thead><tr>
+<th>角度</th>
+<th>候補</th>
+<th>冒頭フック案</th>
+</tr></thead><tbody>
+<tr class="group-start"><td><span class="angle a-trend">1. 今の時流から逆算</span></td>
+<td>日経平均7万円台で焦る前に見る3つ</td>
+<td>日経平均が7万円台と聞いて、今すぐ動かなきゃと思った人はまずここを見てください。</td>
+</tr>
+<tr>
+<td><span class="angle a-trend">1. 今の時流から逆算</span></td>
+<td>AI半導体に乗り遅れた人の「次の見方」</td>
+<td>NVIDIAの次を探す前に、まずAIテーマを4つに分けてください。</td>
+</tr>
+<tr>
+<td><span class="angle a-trend">1. 今の時流から逆算</span></td>
+<td>半導体工場ニュースで見るべき「道具を売る側」</td>
+<td>半導体で儲かるのは、チップを作る会社だけではありません。</td>
+</tr>
+<tr>
+<td><span class="angle a-trend">1. 今の時流から逆算</span></td>
+<td>フィジカルAIを銘柄名ではなく用途で分ける</td>
+<td>フィジカルAI、名前だけで追うと危険です。まず何に使われるAIかで分けます。</td>
+</tr>
+<tr>
+<td><span class="angle a-trend">1. 今の時流から逆算</span></td>
+<td>ホルムズ・原油ニュースで焦る前の確認順</td>
+<td>原油ニュースで関連株を探す前に、確認する順番があります。</td>
+</tr>
+<tr>
+<td><span class="angle a-trend">1. 今の時流から逆算</span></td>
+<td>2026年後半のテーマ投資を「実績投資」に変える</td>
+<td>2026年後半は、夢のテーマより「数字が出ているか」を見た方がいいです。</td>
+</tr>
+<tr>
+<td><span class="angle a-trend">1. 今の時流から逆算</span></td>
+<td>大型IPOニュースを日本株テーマに変換する</td>
+<td>SpaceXやOpenAIの上場ニュース、遠い話で終わらせるのはもったいないです。</td>
+</tr>
+<tr class="group-start"><td><span class="angle a-news">2. 日本株/ニュース接続</span></td>
+<td>日経平均7万円台ニュースを自分の目的に戻す</td>
+<td>大きなニュースほど、最初に見るのは「どの銘柄」ではなく「自分の目的」です。</td>
+</tr>
+<tr>
+<td><span class="angle a-news">2. 日本株/ニュース接続</span></td>
+<td>AI半導体一極集中ニュースで見る「持っていない不安」</td>
+<td>半導体が上がるほど焦る人へ。買う前に見るべきなのは、乗れていない理由です。</td>
+</tr>
+<tr>
+<td><span class="angle a-news">2. 日本株/ニュース接続</span></td>
+<td>商社年収ニュースから見る「人材が集まる業界」</td>
+<td>年収ニュースは羨ましがるだけでなく、資金と人材が集まる業界を見る材料になります。</td>
+</tr>
+<tr>
+<td><span class="angle a-news">2. 日本株/ニュース接続</span></td>
+<td>防衛・エネルギー・宇宙を一括りにしない見方</td>
+<td>防衛関連と聞いて銘柄名に飛ぶ前に、まず分野を分けてください。</td>
+</tr>
+<tr>
+<td><span class="angle a-news">2. 日本株/ニュース接続</span></td>
+<td>円安・インフレ・現金不安を資産配分の話に戻す</td>
+<td>円の価値が不安な時ほど、いきなり商品を選ぶ前に決めることがあります。</td>
+</tr>
+<tr class="group-start"><td><span class="angle a-pattern">3. 過去に伸びた型</span></td>
+<td>関連株の探し方</td>
+<td>関連株、銘柄名から探すとだいたい迷います。</td>
+</tr>
+<tr>
+<td><span class="angle a-pattern">3. 過去に伸びた型</span></td>
+<td>急騰テーマを見る前の保存チェックリスト</td>
+<td>このテーマ、気になる人は保存してから3つだけ確認してください。</td>
+</tr>
+<tr>
+<td><span class="angle a-pattern">3. 過去に伸びた型</span></td>
+<td>「銘柄3選」を見た時にやる分解</td>
+<td>3選動画を見た後、真似する前に必ず分解したいポイントがあります。</td>
+</tr>
+<tr>
+<td><span class="angle a-pattern">3. 過去に伸びた型</span></td>
+<td>攻めと守りのポートフォリオ診断</td>
+<td>そのポートフォリオ、攻めばかりになっていませんか。</td>
+</tr>
+<tr>
+<td><span class="angle a-pattern">3. 過去に伸びた型</span></td>
+<td>半導体の裏側を見る4領域</td>
+<td>半導体テーマを見るなら、まず4つの領域に分けてください。</td>
+</tr>
+<tr>
+<td><span class="angle a-pattern">3. 過去に伸びた型</span></td>
+<td>テーマ投資から実績投資への見直しリスト</td>
+<td>話題だから買う、から一歩進んで、数字で見る順番に変えます。</td>
+</tr>
+<tr>
+<td><span class="angle a-pattern">3. 過去に伸びた型</span></td>
+<td>危ない投資ワードとの距離感</td>
+<td>10倍株、仕込み、オプション。この言葉が出たら、まず距離感を確認してください。</td>
+</tr>
+<tr class="group-start"><td><span class="angle a-beginner">補助. 初心者の不安</span></td>
+<td>現金が安全と思っている人の最初の確認</td>
+<td>現金が安全だと思っている人ほど、見落としやすいリスクがあります。</td>
+</tr>
+<tr>
+<td><span class="angle a-beginner">補助. 初心者の不安</span></td>
+<td>分散投資だけで安心している人の落とし穴</td>
+<td>分散しているのに不安な人は、分け方ではなく持ち方を見てください。</td>
+</tr>
+<tr>
+<td><span class="angle a-beginner">補助. 初心者の不安</span></td>
+<td>投資は増やすためだけではない、減り方を変える見方</td>
+<td>投資が怖い人ほど、まず「増やす」ではなく「減り方」を見てください。</td>
+</tr>
+</tbody></table>
+
+      <h3>最後に統合した候補（詳細版）</h3>
+      <table class="integrated-table">
+<thead><tr>
+<th>統合テーマ</th>
+<th>冒頭フック案</th>
+<th>使い方</th>
+<th>統合根拠</th>
+<th>注意</th>
+<th>参照元</th>
+</tr></thead><tbody>
+<tr>
+<td>日経平均7万円台で焦らない「見る順番」</td>
+<td>日経平均が7万円台と聞いて焦った人、最初に見るのは銘柄ではありません。<br><span class="core">コア: 指数ニュースを、自分の資産配分と目的に戻す。</span></td>
+<td>指数の動き、主導セクター、自分の保有状況、現金比率の順に整理する。ニュースを買い理由にせず、判断材料に変換する回にする。</td>
+<td>ニュースではAI・半導体主導の相場が目立ち、Xでも日経平均7万円台や半導体集中への反応が強い。一方でリール側には現金・インフレ不安、投資の目的整理、分散だけでは不十分という不安解消型がある。</td>
+<td>指数水準から買い時を断定しない。個別銘柄推奨ではなく、焦りを整理するテーマとして扱う。</td>
+<td><div class="refs"><a href="https://diamond.jp/zai/articles/-/1069026" target="_blank" rel="noopener noreferrer">Diamond: 6/22週</a><br><a href="https://x.com/i/trending/2067108173836615900" target="_blank" rel="noopener noreferrer">X: 日経平均/AI</a><br><a href="https://www.instagram.com/reels/DZzn24Dpxtx/" target="_blank" rel="noopener noreferrer">IG: 現金不安</a><br><a href="https://www.instagram.com/reel/DYCBr21uQmc/?igsh=ajlnbHp4ZWtmZXVn" target="_blank" rel="noopener noreferrer">IG: 投資目的</a></div></td>
+</tr>
+<tr>
+<td>AI半導体の次を探す前に分ける4領域</td>
+<td>NVIDIAの次を探す前に、AIテーマを4つに分けてください。<br><span class="core">コア: AI相場を、半導体・装置/素材・フィジカルAI・電力/データセンターに分解する。</span></td>
+<td>「次の銘柄」を直接探すのではなく、AI需要の流れを4領域に分け、それぞれ日本株に接続できる場所を確認する。</td>
+<td>スプレッドシートURLでは半導体の裏側、フィジカルAI、AI関連IPOが複数出ている。YouTube直近検索でもデータセンター、光技術、半導体後続テーマが並び、Xでも半導体主導と集中リスクが同時に見えている。</td>
+<td>「次に来る」と断定しない。テーマ分解の教育コンテンツとして見せる。</td>
+<td><div class="refs"><a href="https://www.instagram.com/reel/DZAJIeQJOdE/?igsh=cXA4cmV4NW44dGZn" target="_blank" rel="noopener noreferrer">IG: 半導体裏側</a><br><a href="https://www.instagram.com/reel/DZZwNOuyL2S/?igsh=d3F6dGg4Yjk0NnQ=" target="_blank" rel="noopener noreferrer">IG: フィジカルAI</a><br><a href="https://www.youtube.com/watch?v=8ZD2UZGP4Zw" target="_blank" rel="noopener noreferrer">YT: データセンター</a><br><a href="https://x.com/i/trending/2067108173836615900" target="_blank" rel="noopener noreferrer">X: 日経平均/AI</a></div></td>
+</tr>
+<tr>
+<td>関連株の探し方: ニュースから銘柄に飛ばない</td>
+<td>関連株、銘柄名から探すとだいたい迷います。<br><span class="core">コア: ニュース、テーマ、バリューチェーン、企業、業績の順に見る。</span></td>
+<td>半導体、AI、防衛、原油などのニュースを題材に、関連株を探す前の順番を示す。山谷さん側で具体例を差し替えやすい型にする。</td>
+<td>リール側には「3選」「5銘柄」「10倍株」など強い見せ方が多いが、そのまま銘柄推奨にすると危険。過去に伸びた型の勢いを残しつつ、探し方へ変換するのが相性よい。</td>
+<td>特定銘柄を買う流れにせず、探索手順と確認材料に留める。</td>
+<td><div class="refs"><a href="https://www.instagram.com/reel/DZXNkzfvc4S/?igsh=eGM4MTJtbnhycnd1" target="_blank" rel="noopener noreferrer">IG: 10倍株3選</a><br><a href="https://www.instagram.com/reel/DZAJIeQJOdE/?igsh=cXA4cmV4NW44dGZn" target="_blank" rel="noopener noreferrer">IG: 半導体裏側</a><br><a href="https://www.youtube.com/watch?v=aa55MAOaDRo" target="_blank" rel="noopener noreferrer">YT: 銘柄探索</a></div></td>
+</tr>
+<tr>
+<td>防衛・エネルギー・地政学ニュースの確認順</td>
+<td>ホルムズ海峡や防衛ニュースで焦る前に、まず分けることがあります。<br><span class="core">コア: 地政学ニュースを、原油・防衛・物流・為替・現金比率に分けて見る。</span></td>
+<td>防衛株や原油関連の話題を、単発銘柄ではなく影響範囲として整理する。ニュース性が強いため、週次テーマとして鮮度を出しやすい。</td>
+<td>ホルムズ海峡、エネルギー、三菱重工/川崎重工/IHI系、防衛ドローンなど、InstagramとYouTubeの両方で強い切り口がある。ニュースにも地政学リスク後退と半導体高の流れがあるため、相場全体との接続が作れる。</td>
+<td>危機を煽りすぎない。上がる銘柄の断定ではなく、影響を確認する順番として扱う。</td>
+<td><div class="refs"><a href="https://www.instagram.com/reels/DW_SqQGy373/" target="_blank" rel="noopener noreferrer">IG: ホルムズ</a><br><a href="https://www.youtube.com/watch?v=FYTNbgrppYA" target="_blank" rel="noopener noreferrer">YT: 防衛株比較</a><br><a href="https://www.youtube.com/watch?v=56YIF9yJ7X8" target="_blank" rel="noopener noreferrer">YT: 防衛ドローン</a><br><a href="https://finance.yahoo.co.jp/news/detail/5787744debf897e392593b63c5055f9a181416ef" target="_blank" rel="noopener noreferrer">Yahoo/株探</a></div></td>
+</tr>
+<tr>
+<td>現金・円安・インフレ不安を資産配分の話に戻す</td>
+<td>現金が安全だと思っている人ほど、見落としやすいリスクがあります。<br><span class="core">コア: 現金不安を、生活防衛資金と長期資金の分け方に戻す。</span></td>
+<td>円安、物価高、インフレ不安を入口にしつつ、最後は現金比率・投資期間・リスク許容度の整理へ落とす。</td>
+<td>現金が最強という思い込み、円の価値不安、投資の目的整理というリールが並んでいる。初心者不安は主軸にしすぎず、時流テーマの補助として使うと自然。</td>
+<td>日本円が危ないと断定しない。恐怖訴求は入口に留め、資産配分の整理へ戻す。</td>
+<td><div class="refs"><a href="https://www.instagram.com/reels/DZzn24Dpxtx/" target="_blank" rel="noopener noreferrer">IG: 現金不安</a><br><a href="https://www.instagram.com/reel/DYZd2XpSayc/?igsh=OWNtMjBnamtvMDBv" target="_blank" rel="noopener noreferrer">IG: 円/インフレ</a><br><a href="https://www.instagram.com/reel/DYCBr21uQmc/?igsh=ajlnbHp4ZWtmZXVn" target="_blank" rel="noopener noreferrer">IG: 投資目的</a><br><a href="https://www.youtube.com/watch?v=NNG8fLc8RiE" target="_blank" rel="noopener noreferrer">YT: NISA準備</a></div></td>
+</tr>
+<tr>
+<td>危ない投資ワードを見た時の距離感</td>
+<td>10倍株、仕込み、オプション。この言葉が出たら、まず距離感を確認してください。<br><span class="core">コア: 強い言葉に反応する前に、商品の難度・損失幅・期間・自分との適合を確認する。</span></td>
+<td>リールで伸びやすい強いワードを否定せず、見る側が判断を急がないためのチェックリストに変換する。</td>
+<td>10倍株、仕込み、オプション、急騰銘柄の型は引きが強い。一方で売買推奨や過度な煽りになりやすいため、最後に危険部分だけ調整するテーマとして使いやすい。</td>
+<td>オプションなど高度な金融商品の手順解説に踏み込まない。知識の距離感を伝える回にする。</td>
+<td><div class="refs"><a href="https://www.instagram.com/reel/DZXNkzfvc4S/?igsh=eGM4MTJtbnhycnd1" target="_blank" rel="noopener noreferrer">IG: 10倍株3選</a><br><a href="https://www.instagram.com/reel/DWQ8Vk7S9GN/?igsh=dzMwOWd2NnY4c242" target="_blank" rel="noopener noreferrer">IG: オプション</a><br><a href="https://www.instagram.com/reel/DZhnnGJBukr/?igsh=dWNvdDdyOHkyYnE1" target="_blank" rel="noopener noreferrer">IG: 分散投資</a></div></td>
+</tr>
+</tbody></table>
+
+      <details>
+        <summary>スプレッドシート版の根拠メモを確認する</summary>
+        <div class="accordion-body">
+          <table class="">
+<thead><tr>
+<th>項目</th>
+<th>今回の扱い</th>
+</tr></thead><tbody>
+<tr>
+<td>対象URL</td>
+<td>スプレッドシートのC列が2026年6月22日の13本を対象。Instagramリールは動画・投稿文・文字起こしを確認。</td>
+</tr>
+<tr>
+<td>Instagramで強かった型</td>
+<td>3選/5選、関連株、チェックリスト、急騰・仕込み、円安/インフレ不安、半導体の裏側、フィジカルAI、防衛/原油。</td>
+</tr>
+<tr>
+<td>YouTubeで補強した温度感</td>
+<td>直近公開検索で、AI半導体、データセンター、光技術/IOWN、防衛株、NISA/高配当、銘柄探索系を確認。</td>
+</tr>
+<tr>
+<td>Xで見た温度感</td>
+<td>日経平均7万円台、AI・半導体主導、半導体以外への不満や集中リスクが見えたため、時流候補はAI半導体を強めに配置。</td>
+</tr>
+<tr>
+<td>ニュースで見た温度感</td>
+<td>Yahoo/株探、Diamond ZAiを確認し、日経平均の連騰、AI/半導体主導、地政学リスク、循環物色の可能性を日本株接続の材料にした。</td>
+</tr>
+<tr>
+<td>安全面</td>
+<td>最初から丸めず、伸びそうな型を残したうえで、売買推奨・断定・過度な煽りになる部分だけ注意欄で調整。</td>
+</tr>
+</tbody></table>
+        </div>
+      </details>
+    </section>
+
+    <section class="panel" id="panel-yamatani" role="tabpanel" aria-labelledby="tab-yamatani">
+      <h2>2. 山谷さんリストアップURL版</h2>
+      <div class="empty">
+        <p>山谷さん本人のリールURLは現時点では未着です。URL受領後、このタブに同じ形式で候補を作成します。</p>
+      </div>
+      <table class="">
+<thead><tr>
+<th>出力する項目</th>
+<th>内容</th>
+</tr></thead><tbody>
+<tr>
+<td>今回の状態</td>
+<td>山谷さん本人のリールURLは未着のため、このタブでは候補生成を行わず、差し替え前提の空欄扱いにしています。</td>
+</tr>
+<tr>
+<td>URL受領後の作業</td>
+<td>山谷さんがリストアップしたリールを同じ形式で分析し、角度別の独立候補と最後の統合候補を作成します。</td>
+</tr>
+<tr>
+<td>見方</td>
+<td>スプレッドシートURL版と同じ構成にするため、比較しやすく、必要なら両方の候補を後から統合できます。</td>
+</tr>
+</tbody></table>
+      <details>
+        <summary>差し替え時の見方を確認する</summary>
+        <div class="accordion-body">
+          <p>山谷さん本人URLを受領したら、スプレッドシートURL版と同じく「角度別の独立候補」と「最後に統合した候補（詳細版）」で出力します。参照URLが異なるだけで、表の構成と判断軸は揃えます。</p>
+        </div>
+      </details>
+    </section>
+
+    <footer>本レポートは、売買推奨ではなく、週次リールテーマを選ぶための調査・企画材料です。</footer>
+  </main>
+
+  <script>
+    const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+    const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        tabs.forEach((t) => t.setAttribute('aria-selected', String(t === tab)));
+        panels.forEach((panel) => panel.classList.toggle('active', panel.id === tab.getAttribute('aria-controls')));
+      });
+    });
+  </script>
+</body>
+</html>
